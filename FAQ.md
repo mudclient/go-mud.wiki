@@ -1,3 +1,22 @@
 ## GoMud 现在能用了吗？
 
-简单的回答是，**能用了**。没错，不论你是 Linux 用户、macOS 用户，还是 Linux 用户，你都可以用 GoMud 登录[北大侠客行](http://www.pkuxkx.net/)，开始挖泥巴了。
+简单的回答是，**能用了**。没错，不论你是 Linux 用户、macOS 用户，还是 Windows 用户，你都可以用 GoMud 登录[北大侠客行](http://www.pkuxkx.net/)，开始挖泥巴了。
+
+## Windows 下也可以用吗？
+
+虽然 GoMud 主要是为了 macOS/Linux 用户设计，但的确可以在 Windows 下使用。但你需要先下载一个 [Windows 下的运行环境](https://github.com/dzpao/go-mud/releases/tag/fake-tag-for-windows-runtime)。
+
+## 哪里可以下载呢？
+
+你可以到 https://github.com/dzpao/go-mud/releases 这里选择你需要的版本下载。推荐使用最新版。
+
+GoMud 同时支持多种不同的平台，包括 32 位和 64 位硬件，请注意选择合适的版本。
+
+## 有使用说明了吗？
+
+目前功能很少，应该不需要什么说明就可以使用。使用中有问题我会记在这里，形成 FAQ。
+
+## 能兼容 zmud/mush/mudlet/tintin 等等的机器吗？
+
+不能。现阶段（v0.6）的 GoMud 还不支持脚本语言。将来就算是有了，由于客户端种类繁多，版本各异，所以也不打算 100% 兼容别的客户端脚本。
+但 GoMud 自身的脚本语言在设计时会参考已有的这写客户端，尽量不会让大家太过讶异。
