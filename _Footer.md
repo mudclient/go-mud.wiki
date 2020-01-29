@@ -1,1 +1,1 @@
-GoMud —— 支持 utf-8 的中文 MUD 客户端
+GoMud —— 支持 UTF-8 的中文 MUD 客户端
