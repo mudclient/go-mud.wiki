@@ -1,1 +1,4 @@
-Welcome to the go-mud wiki!
+* [[支持平台与安装指南]]
+* [[配置与运行]]
+
+* [[FAQ]]
